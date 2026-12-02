@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<extentreports>
+
+    <configuration>
+
+        <theme>DARK</theme>
+
+        <encoding>UTF-8</encoding>
+
+        <protocol>HTTPS</protocol>
+
+        <timelineEnabled>true</timelineEnabled>
+
+        <offlineMode>false</offlineMode>
+
+        <thumbnailForBase64>true</thumbnailForBase64>
+
+        <documentTitle>My Extent Report</documentTitle>
+
+        <reportName>My Automation Report</reportName>
+
+        <timeStampFormat>MMM dd, yyyy HH:mm:ss</timeStampFormat>
+
+        <scripts>
+
+            <![CDATA[
+
+            ]]>
+
+        </scripts>
+
+        <styles>
+
+            <![CDATA[
+
+            ]]>
+
+        </styles>
+
+    </configuration>
+
+</extentreports>
