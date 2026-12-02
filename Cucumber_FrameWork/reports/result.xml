@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="15.241" tests="1" skipped="0" failures="0" errors="0">
+<testcase classname="User Authentication Using Driver and Hooks" name="Successful Login with Valid User Credentials" time="14.971">
+<system-out><![CDATA[
+Given the user navigates to the application Login screen....................passed
+When The user provides the Username "admin".................................passed
+And The user provides the Password "admin123"...............................passed
+And The user selects the Login button.......................................passed
+Then The page should appear successfully....................................passed
+]]></system-out>
+</testcase>
+</testsuite>

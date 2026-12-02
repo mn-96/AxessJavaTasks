@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="54.942" tests="1" skipped="0" failures="0" errors="0">
+<testcase classname="Create a New User in the Application" name="Verify successful administrator login and creation of a new user" time="54.701">
+<system-out><![CDATA[
+Given the administrator user navigates to the application's login page......passed
+When the administrator user enters the Username "admin" and Password "admin123", then selects the Sign In button.passed
+Then the application should validate the correct credentials and grant the administrator user access.passed
+And the application dashboard should be displayed successfully for the user.passed
+When the administrator user navigates to the Administration section.........passed
+And opens the User Management page..........................................passed
+And enters the required details for the new user EmployeeName "Charles" NewUsername "charlescarter" NewPassword: "Abcdefg!123".passed
+And clicks the Save option to submit the new user information...............passed
+Then the newly created employee details should be saved successfully in the application..passed
+]]></system-out>
+</testcase>
+</testsuite>

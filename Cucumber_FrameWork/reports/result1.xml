@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="35.68" tests="1" skipped="0" failures="0" errors="0">
+<testcase classname="Add a New Job Title to the Application" name="Verify that an administrator can register a new job title successfully" time="35.409">
+<system-out><![CDATA[
+Given the administrator opens the application's sign-in screen..............passed
+When the administrator provides the Username "admin" and Password "admin123" and clicks on the Sign In option.passed
+Then the system should authenticate the administrator successfully..........passed
+And the home dashboard should be visible....................................passed
+When the administrator accesses the Administration menu.....................passed
+And opens the Job Titles management page....................................passed
+And fills in the required information for a new job Title "Senior QA Engg." and Description "Senior Quality Assurance Engineer".passed
+And submits the entered details using the Save option.......................passed
+Then the newly added job title should be saved successfully.................passed
+]]></system-out>
+</testcase>
+</testsuite>
